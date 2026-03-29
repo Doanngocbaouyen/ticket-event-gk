@@ -5,8 +5,8 @@ const {DynamoDBDocument} = require("@aws-sdk/lib-dynamodb");
 const info ={
     region: "ap-southeast-1",
     credentials: {
-        accessKeyId: "AKIARWG53UI7IQK6KH7A",
-        serectAccessKey: "LeLMor39UdJjecwW89syM7uTnZ+DTX0ZxS02mMyk",
+        accessKeyId: "",
+        serectAccessKey: "",
     },
 };
 
